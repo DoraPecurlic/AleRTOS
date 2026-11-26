@@ -9,6 +9,7 @@ CPP_SRCS += \
 ../Application/Src/InputTask.cpp \
 ../Application/Src/LedIndicator.cpp \
 ../Application/Src/LogicTask.cpp \
+../Application/Src/OledDisplay.cpp \
 ../Application/Src/OutputTask.cpp \
 ../Application/Src/UserButton.cpp 
 
@@ -17,6 +18,7 @@ OBJS += \
 ./Application/Src/InputTask.o \
 ./Application/Src/LedIndicator.o \
 ./Application/Src/LogicTask.o \
+./Application/Src/OledDisplay.o \
 ./Application/Src/OutputTask.o \
 ./Application/Src/UserButton.o 
 
@@ -25,6 +27,7 @@ CPP_DEPS += \
 ./Application/Src/InputTask.d \
 ./Application/Src/LedIndicator.d \
 ./Application/Src/LogicTask.d \
+./Application/Src/OledDisplay.d \
 ./Application/Src/OutputTask.d \
 ./Application/Src/UserButton.d 
 
@@ -36,7 +39,7 @@ Application/Src/%.o Application/Src/%.su Application/Src/%.cyclo: ../Application
 clean: clean-Application-2f-Src
 
 clean-Application-2f-Src:
-	-$(RM) ./Application/Src/AlarmController.cyclo ./Application/Src/AlarmController.d ./Application/Src/AlarmController.o ./Application/Src/AlarmController.su ./Application/Src/InputTask.cyclo ./Application/Src/InputTask.d ./Application/Src/InputTask.o ./Application/Src/InputTask.su ./Application/Src/LedIndicator.cyclo ./Application/Src/LedIndicator.d ./Application/Src/LedIndicator.o ./Application/Src/LedIndicator.su ./Application/Src/LogicTask.cyclo ./Application/Src/LogicTask.d ./Application/Src/LogicTask.o ./Application/Src/LogicTask.su ./Application/Src/OutputTask.cyclo ./Application/Src/OutputTask.d ./Application/Src/OutputTask.o ./Application/Src/OutputTask.su ./Application/Src/UserButton.cyclo ./Application/Src/UserButton.d ./Application/Src/UserButton.o ./Application/Src/UserButton.su
+	-$(RM) ./Application/Src/AlarmController.cyclo ./Application/Src/AlarmController.d ./Application/Src/AlarmController.o ./Application/Src/AlarmController.su ./Application/Src/InputTask.cyclo ./Application/Src/InputTask.d ./Application/Src/InputTask.o ./Application/Src/InputTask.su ./Application/Src/LedIndicator.cyclo ./Application/Src/LedIndicator.d ./Application/Src/LedIndicator.o ./Application/Src/LedIndicator.su ./Application/Src/LogicTask.cyclo ./Application/Src/LogicTask.d ./Application/Src/LogicTask.o ./Application/Src/LogicTask.su ./Application/Src/OledDisplay.cyclo ./Application/Src/OledDisplay.d ./Application/Src/OledDisplay.o ./Application/Src/OledDisplay.su ./Application/Src/OutputTask.cyclo ./Application/Src/OutputTask.d ./Application/Src/OutputTask.o ./Application/Src/OutputTask.su ./Application/Src/UserButton.cyclo ./Application/Src/UserButton.d ./Application/Src/UserButton.o ./Application/Src/UserButton.su
 
 .PHONY: clean-Application-2f-Src
 

@@ -33,7 +33,8 @@ Application/Src/OutputTask.o: ../Application/Src/OutputTask.cpp \
  ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_tim_ex.h \
  ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h \
  ../Core/Inc/main.h \
- D:/STM32_Projects/AleRTOS/Application/Inc/AlarmState.hpp
+ D:/STM32_Projects/AleRTOS/Application/Inc/AlarmState.hpp \
+ D:/STM32_Projects/AleRTOS/Application/Inc/OledDisplay.hpp
 ../Core/Inc/OutputTask.h:
 ../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.h:
 D:/STM32_Projects/AleRTOS/Application/Inc/LedIndicator.hpp:
@@ -69,3 +70,4 @@ D:/STM32_Projects/AleRTOS/Application/Inc/LedIndicator.hpp:
 ../Drivers/STM32F4xx_HAL_Driver/Inc/stm32f4xx_hal_uart.h:
 ../Core/Inc/main.h:
 D:/STM32_Projects/AleRTOS/Application/Inc/AlarmState.hpp:
+D:/STM32_Projects/AleRTOS/Application/Inc/OledDisplay.hpp:
