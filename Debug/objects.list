@@ -2,6 +2,7 @@
 "./Application/Src/InputTask.o"
 "./Application/Src/LedIndicator.o"
 "./Application/Src/LogicTask.o"
+"./Application/Src/OledDisplay.o"
 "./Application/Src/OutputTask.o"
 "./Application/Src/UserButton.o"
 "./Core/Src/freertos.o"

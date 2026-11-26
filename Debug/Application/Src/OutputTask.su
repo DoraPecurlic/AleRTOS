@@ -1,1 +1,1 @@
-../Application/Src/OutputTask.cpp:9:17:void OutputTask_Run(osMessageQueueId_t)	32	static
+../Application/Src/OutputTask.cpp:13:17:void OutputTask_Run(osMessageQueueId_t)	40	static,ignoring_inline_asm
